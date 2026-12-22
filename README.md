@@ -33,14 +33,6 @@
 
 ## 中文说明
 
-### v1.3.8 更新
-
-设置页现将正文保存数、非零待补与下一步操作集中展示，专辑明细和排查工具默认折叠。收藏保存数包含专辑，同一篇笔记只计一次。同步遇到登录过期或请求拒绝时暂停；已保存正文、媒体和评论分别记录状态，旧文件与用户修改受到保护。
-
-**验证范围**：129 项离线测试、类型检查和构建通过；真实 Obsidian 网页采集和问题账号恢复尚未验收，不代表 406 或大专辑完整采集已解决。列表末页仍未确认，更多回复尚未自动展开。最低要求为 Obsidian 1.1.0 桌面版；最低宿主兼容性尚未实测。
-
-更新包和完整说明见 [v1.3.8 Release](https://github.com/unintended0x/xhs2obsidian/releases/tag/v1.3.8)。
-
 ### ✨ 功能一览
 
 | 功能 | 说明 |
@@ -185,10 +177,6 @@ Cookie 已过期，点击「重新登录」完成一次登录即可。
 ---
 
 ## English
-
-### v1.3.8 update
-
-Simplified settings, corrected album-aware bookmark counts, and recoverable per-account sync state with separate body, media and comment progress. Existing files and user edits are preserved. All 129 offline tests, type checking and the production build pass. Live Obsidian collection and affected-account recovery remain unverified; complete list enumeration and expanded replies are not guaranteed. Requires Obsidian desktop 1.1.0 or later; minimum-host compatibility has not been tested.
 
 ### ✨ Features
 
