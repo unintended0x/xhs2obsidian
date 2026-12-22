@@ -100,13 +100,7 @@ comments: 11
 
 ### 🚀 安装
 
-#### 方式一：从 Release 安装
-
-1. 前往 [**Releases**](https://github.com/unintended0x/xhs2obsidian/releases/latest) 下载最新 `xhs2obsidian-x.x.x.zip`
-2. 解压后将文件夹复制到 Vault 的 `.obsidian/plugins/` 目录
-3. Obsidian → **设置 → 第三方插件** → 关闭「安全模式」→ 刷新列表 → 启用 **XHS Sync**
-
-#### 方式二：BRAT 安装（自动更新）
+请通过 **BRAT** 安装，后续版本会自动更新；手动覆盖文件不会收到更新。
 
 1. 在 Obsidian 社区插件中安装并启用 **BRAT**（Beta Reviewer's Auto-update Tool）
 2. 打开 BRAT → 选择 **Add Beta plugin**
@@ -211,13 +205,7 @@ Simplified settings, corrected album-aware bookmark counts, and recoverable per-
 
 ### 🚀 Installation
 
-#### Option 1: Download Release (Recommended)
-
-1. Download the latest `xhs2obsidian-x.x.x.zip` from [**Releases**](https://github.com/unintended0x/xhs2obsidian/releases/latest)
-2. Extract and copy the folder to your Vault's `.obsidian/plugins/` directory
-3. Obsidian → **Settings → Community plugins** → Disable safe mode → Refresh → Enable **XHS Sync**
-
-#### Option 2: Install via BRAT (Auto-update)
+Install via **BRAT** so future versions update automatically. Manually replacing files won't receive updates.
 
 1. Install and enable **BRAT** (Beta Reviewer's Auto-update Tool) from Obsidian community plugins
 2. Open BRAT → **Add Beta plugin**
