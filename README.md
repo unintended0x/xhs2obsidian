@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="#中文说明">中文</a> · <a href="#english">English</a>
+  <a href="#中文说明">中文</a> · <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
@@ -94,16 +94,27 @@ comments: 11
 
 请通过 **BRAT** 安装，后续版本会自动更新；手动覆盖文件不会收到更新。
 
-1. 在 Obsidian 社区插件中安装并启用 **BRAT**（Beta Reviewer's Auto-update Tool）
-2. 打开 BRAT → 选择 **Add Beta plugin**
-3. 输入仓库地址：
+1. 打开 Obsidian → **设置 → 第三方插件 → 社区插件市场**，点击「**浏览**」，搜索 **BRAT** 并安装、启用
+
+   <img src="assets/brat-step1-browse.png" alt="第三方插件 → 社区插件市场 → 浏览" width="720" />
+
+   <img src="assets/brat-step2-search.png" alt="搜索 BRAT 并安装" width="480" />
+
+2. 回到 **设置 → 第三方插件**，在左侧插件列表中找到并点开 **BRAT**
+3. 点击「**Beta 插件列表**」右侧的 **＋**
+
+   <img src="assets/brat-step3-plus.png" alt="Beta 插件列表右侧的加号" width="720" />
+
+4. 在弹出的「Beta 插件的 GitHub 仓库」输入框中填入仓库地址，按回车（会自动选中「最新版本」）：
 
    ```
    https://github.com/unintended0x/xhs2obsidian
    ```
 
-4. 安装完成后，在 Obsidian **设置 → 第三方插件** 中启用 **XHS Sync**
-5. BRAT 会跟随 GitHub Release 自动检测并更新到最新版本
+   <img src="assets/brat-step4-repo.png" alt="填写 GitHub 仓库地址并添加插件" width="720" />
+
+5. 点击「**添加插件**」，安装完成后在 Obsidian **设置 → 第三方插件** 中确保 **XHS Sync** 已启用
+6. BRAT 会跟随 GitHub Release 自动检测并更新到最新版本
 
 > **注意：** 本插件使用 Electron 浏览器窗口，仅支持 Obsidian **桌面端**（macOS / Windows / Linux）。
 
@@ -173,70 +184,6 @@ Cookie 已过期，点击「重新登录」完成一次登录即可。
 
 **Q：定时同步被自动关闭了**  
 遇到限流或 Cookie 失效时插件会自动关闭定时同步以保护账号，处理后在设置中重新开启。
-
----
-
-## English
-
-### ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 📚 **3 content types** | Bookmarks · Likes · Posts |
-| 🖼️ **Local media** | Images and videos downloaded locally for offline access |
-| 🤖 **AI classification** | Auto-categorize notes into custom folders via any OpenAI-compatible API |
-| 💬 **Comment sync** | Optionally sync top-level and sub-comments with configurable limits |
-| ⏱️ **Auto sync** | Background timer-based sync, pauses on rate-limit or auth failure |
-| 🔄 **Incremental sync** | Tracks synced IDs to avoid duplicates |
-| 📁 **Album folders** | Bookmarks organized into album sub-folders |
-| 📝 **Structured notes** | Frontmatter with id, author, tags, aiTags, category, likes, comments |
-
-### 🚀 Installation
-
-Install via **BRAT** so future versions update automatically. Manually replacing files won't receive updates.
-
-1. Install and enable **BRAT** (Beta Reviewer's Auto-update Tool) from Obsidian community plugins
-2. Open BRAT → **Add Beta plugin**
-3. Enter the repository URL:
-
-   ```
-   https://github.com/unintended0x/xhs2obsidian
-   ```
-
-4. Once installed, enable **XHS Sync** in Obsidian **Settings → Community plugins**
-5. BRAT will automatically detect new GitHub Releases and keep the plugin up to date
-
-> **Note:** This plugin uses Electron browser windows and only works on Obsidian **desktop** (macOS / Windows / Linux).
-
-### 📖 Quick Start
-
-1. **Login** — Settings → XHS Sync → **Login** → complete login in the built-in browser → click **Extract Cookie**
-2. **Configure** — Choose your sync target (bookmarks, likes, or posts)
-3. **Sync** — Click the cloud icon in the ribbon, or use the command palette (`Cmd/Ctrl+P`)
-
-### ⚙️ Configuration
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| Root folder | `RedNote` | Storage directory in your vault |
-| Sync target | Bookmarks | What to sync via ribbon icon |
-| Sync tags | On | Write hashtags to frontmatter |
-| Sync albums | Off | Organize bookmarks into album sub-folders |
-| Fetch comments | Off | Sync comments and replies per note |
-| Auto sync | Off | Background sync at a fixed interval |
-| Sync interval | 10 min | Minimum 10 minutes recommended |
-| AI classify | Off | Requires OpenAI-compatible API credentials |
-
-### ❓ FAQ
-
-**Q: "Please login first" error**  
-Your cookie has expired. Click "Re-login" in settings to refresh.
-
-**Q: Sync stops with a rate-limit error**  
-Reduce batch size to 3–5 and wait a few minutes before retrying.
-
-**Q: Images or videos are missing**  
-XHS media URLs expire quickly. Sync soon after saving content. Clear cache to retry failed downloads.
 
 ---
 
